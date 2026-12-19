@@ -35,10 +35,10 @@
     "approved_at": "2026-11-07T10:32:38.256Z"
   },
   {
-    "title": "MbongeRedeem Portfolio",
-    "one_liner": "A clean, minimalist portfolio template for Backend Engineers, built with Next.js 14 and Tailwind CSS.",
-    "problem": "Backend engineers need a professional portfolio to showcase technical maturity, system architecture, and infrastructure skills.",
-    "approach": "Provides a ready-to-use, dark-mode-first Next.js 14 app with Tailwind CSS, Lucide React icons, and JetBrains Mono typography, allowing easy content customization.",
+    "title": "Mbonge Redeem Backend Engineer Portfolio",
+    "one_liner": "A proof‑led personal portfolio built with Next.js 14, React 18, TypeScript, and Tailwind CSS, linking directly to public repositories.",
+    "problem": "Backend engineers need a concise, evidence‑driven portfolio that showcases projects and provides direct repository links.",
+    "approach": "The site uses Next.js App Router and a clean UI to highlight selected projects, each pointing to its public source for validation.",
     "stack": [
       "@types/node",
       "@types/react",
@@ -56,21 +56,21 @@
       "typescript"
     ],
     "highlights": [
-      "Next.js 14 App Router structure",
-      "Dark mode first Tailwind CSS styling",
-      "Lucide React icon integration",
-      "JetBrains Mono typography",
-      "Deployable via Vercel with minimal setup"
+      "Proof‑led design linking to public repos",
+      "Next.js 14 App Router with React 18 and TypeScript",
+      "Tailwind CSS with animation support",
+      "Smart Portfolio Maker, Spring Boot Boilerplate, Live Crypto Tracker projects showcased",
+      "Hosted and deployed on Vercel"
     ],
     "demo_url": "https://mbonge-redeem-portfolio.vercel.app/",
     "id": "mbongeR-MbongeRedeem-portfolio",
     "source_repo": "mbongeR/MbongeRedeem-portfolio",
-    "source_sha": "7639096986b750d765af92a32ff335cade481a29",
+    "source_sha": "f70afa06f3c63c746d84fc13db67ab11fd92726d",
     "repo_url": "https://github.com/mbongeR/MbongeRedeem-portfolio",
     "is_private": false,
     "homepage": "https://mbonge-redeem-portfolio.vercel.app",
     "license": null,
-    "updated_at": "2026-11-07T09:30:13.187Z",
-    "approved_at": "2026-11-07T09:30:13.187Z"
+    "updated_at": "2026-12-19T08:01:27.475Z",
+    "approved_at": "2026-12-19T08:01:27.475Z"
   }
 ]
