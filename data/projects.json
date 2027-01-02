@@ -35,42 +35,36 @@
     "approved_at": "2026-11-07T10:32:38.256Z"
   },
   {
-    "title": "MbongeRedeem Portfolio",
-    "one_liner": "A clean, minimalist portfolio template for Backend Engineers, built with Next.js 14 and Tailwind CSS.",
-    "problem": "Backend engineers need a professional portfolio to showcase technical maturity, system architecture, and infrastructure skills.",
-    "approach": "Provides a ready-to-use, dark-mode-first Next.js 14 app with Tailwind CSS, Lucide React icons, and JetBrains Mono typography, allowing easy content customization.",
+    "title": "Mbonge Redeem Portfolio",
+    "one_liner": "A proof‑led portfolio showcasing Mbonge Redeem’s backend engineering expertise with Java, Spring Boot, and modern web tech.",
+    "problem": "Demonstrate backend engineering skills and provide direct links to project repositories for potential collaborators or employers.",
+    "approach": "Using Next.js 14 App Router, React 18, TypeScript, Tailwind CSS, and Lucide icons to build a responsive site that links to public repos, emphasizing proof of work.",
     "stack": [
-      "@types/node",
-      "@types/react",
-      "@types/react-dom",
-      "autoprefixer",
-      "eslint",
-      "eslint-config-next",
-      "lucide-react",
-      "next",
-      "postcss",
-      "react",
-      "react-dom",
-      "tailwindcss",
-      "tailwindcss-animate",
-      "typescript"
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Lucide React",
+      "Autoprefixer",
+      "ESLint",
+      "Eslint-config-next",
+      "PostCSS",
+      "Tailwind CSS Animate"
     ],
     "highlights": [
-      "Next.js 14 App Router structure",
-      "Dark mode first Tailwind CSS styling",
-      "Lucide React icon integration",
-      "JetBrains Mono typography",
-      "Deployable via Vercel with minimal setup"
+      "Direct links to public GitHub repos for each showcased project",
+      "Built with Next.js 14 App Router and TypeScript for modern frontend architecture",
+      "Responsive design using Tailwind CSS and Lucide icons"
     ],
     "demo_url": "https://mbonge-redeem-portfolio.vercel.app/",
     "id": "mbongeR-MbongeRedeem-portfolio",
     "source_repo": "mbongeR/MbongeRedeem-portfolio",
-    "source_sha": "7639096986b750d765af92a32ff335cade481a29",
+    "source_sha": "d580afeedfcbfff0d9350f82755fe6c72910bea5",
     "repo_url": "https://github.com/mbongeR/MbongeRedeem-portfolio",
     "is_private": false,
     "homepage": "https://mbonge-redeem-portfolio.vercel.app",
     "license": null,
-    "updated_at": "2026-11-07T09:30:13.187Z",
-    "approved_at": "2026-11-07T09:30:13.187Z"
+    "updated_at": "2027-01-02T09:17:17.462Z",
+    "approved_at": "2027-01-02T09:17:17.462Z"
   }
 ]
